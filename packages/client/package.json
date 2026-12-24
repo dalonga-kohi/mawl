@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@mawl/contracts": "workspace:*",
-    "@orpc/client": "1.15.7",
-    "@orpc/contract": "1.15.7",
-    "@orpc/tanstack-query": "1.15.7",
-    "@tanstack/query-core": "5.104.4"
+    "@orpc/client": "1.17.4",
+    "@orpc/contract": "1.17.4",
+    "@orpc/tanstack-query": "1.17.4",
+    "@tanstack/query-core": "5.108.9"
   },
   "devDependencies": {
     "@mawl/testkit": "workspace:*"
